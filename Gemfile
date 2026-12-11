@@ -77,5 +77,5 @@ end
 # Custom Added Gems
 gem "devise"
 
-gem "openai", "~> 0.125.0"
+gem "openai", "~> 1.5.0"
 gem "ruby_llm"
