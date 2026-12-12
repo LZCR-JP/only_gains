@@ -96,3 +96,5 @@ bin/rails mentor_voices:warm
 ```
 
 See `app/models/mentor_voice.rb` for details, including `EDGE_TTS_BIN` for a custom binary.
+
+© 2026 Lance Roraldo, Lucas Kusamoto, Lucas Nepomuceno. All rights reserved. This code is shared for portfolio viewing only.
