@@ -7,7 +7,13 @@
     <meta name="application-name" content="Only Gains">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="theme-color" content="#0f0e0f">
+    <meta name="description" content="Pick an iconic AI coach, get a workout plan built for you, and adjust it in chat.">
+    <meta property="og:title" content="<%= content_for(:title) || "Only Gains" %>">
+    <meta property="og:description" content="Pick an iconic AI coach, get a workout plan built for you, and adjust it in chat.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="<%= request.original_url %>">
     <meta property="og:image" content="<%= image_url("logo-original.jpg") %>">
+    <meta name="twitter:card" content="summary_large_image">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
 
