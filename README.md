@@ -2,6 +2,17 @@
 
 **Train with a legend in your corner. Pick an iconic AI coach, get a workout plan built for you, and keep adjusting it in chat.**
 
+🔗 **Live app:** [ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com](https://ai-assistant-lzcr-jp-1ced9df92add.herokuapp.com/)
+
+<p>
+  <img height="180" alt="Choose your coach: six AI mentors" src="https://github.com/user-attachments/assets/f58f04db-daaf-4f2b-b28d-220fe66738ab" />
+  <img height="180" alt="Set up your workout with a 3D mentor stage" src="https://github.com/user-attachments/assets/91bc8911-099b-4d1a-b2f0-4a6baad4aefc" />
+</p>
+<p>
+  <img height="250" alt="Today's workout plan and weekly progress" src="https://github.com/user-attachments/assets/6e4cc77d-3cae-49eb-bb07-b2ce668e325a" />
+  <img height="250" alt="Coach suggests a workout change to accept or reject" src="https://github.com/user-attachments/assets/9d3be86c-7bf0-432f-843a-f8e01b27dd04" />
+</p>
+
 ## The problem
 
 Generic workout plans ignore your equipment, schedule and level, and they are easy to quit. OnlyGains gives you a plan that fits your life and a coach with a personality, so you stay locked in.
